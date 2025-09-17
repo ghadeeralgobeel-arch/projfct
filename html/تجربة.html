@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تقليب 7 صور أفقيًا</title>
+  <style>
+    body {
+      background-color: #211c1c;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+    }
+
+    .image-container {
+      width: 320px;
+      height: 240px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .image-strip {
+      display: flex;
+      transition: transform 1s ease;
+    }
+
+    .image-strip img {
+      width: 320px;
+      height: 240px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="image-container">
+    <div class="image-strip" id="imageStrip">
+      <img src="../صور/1.jpg" alt="صورة 1">
+      <img src="../صور/2.jpg" alt="صورة 2">
+      <img src="../صور/3.jpg" alt="صورة 3">
+      <img src="../صور/4.jpg" alt="صورة 4">
+      <img src="../صور/5.jpg" alt="صورة 5">
+      <img src="../صور/6.jpg" alt="صورة 6">
+      <img src="../صور/7.jpg" alt="صورة 7">
+    </div>
+  </div>
+
+  <script>
+    const imageStrip = document.getElementById('imageStrip');
+    let currentIndex = 0;
+    const totalImages = 7;
+
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % totalImages;
+      imageStrip.style.transform = `translateX(-${currentIndex * 320}px)`;
+    }, 2000); // التبديل كل ثانيتين
+  </script>
+
+</body>
+</html>

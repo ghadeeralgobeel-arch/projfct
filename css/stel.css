@@ -1,0 +1,96 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+
+body{
+  background-color: rgb(17, 17, 18);
+} 
+
+/* حق مختبرات العلواني */
+div {
+    background-color: rgb(138, 149, 155);
+    color: rgb(15, 14, 15) ;
+    text-align: center;
+    margin: 50px; 
+    height: 50px;
+    /*   والثالث مقدار الشفافيةو الثاني مقدار النزول لتحت الاول الازاحه لليمين  */
+    transform: scale(1.2);
+}
+.it1:hover{
+    transform: scale(1.5);    
+}
+
+/* حق الروابط */
+nav ul  a {
+    display: inline-block;
+    margin: 4px 20px;
+    text-align: center;
+   background-color: #f0a8f0;
+   width: 200px;
+   height: 50px;
+}
+/*  المربعلما نأشر علية يتغير لونة */
+
+.it2:hover{
+    background-color: rgb(33, 119, 181);
+    transform: scale(1.2);
+    animation-name:it2 ;
+    animation-duration: 3s;
+}
+
+/*  الرابطلما نأشر علية يتغير لونة */
+a:hover{
+    color: rgb(12, 12, 12);
+    
+}
+/* مايتغير لون الرابط بعد الضغط عليه */
+ a:visited{
+    color: blue;
+ }
+section {
+    
+     border-style: groove;
+     border-color: rgb(244, 115, 115); 
+    text-align: center;  
+
+    border-radius: 50px;   
+    border-top: 50px;
+
+}
+
+body {
+      font-family: Tahoma, sans-serif;
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 200px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: all 0.6s ease-in-out;
+      cursor: pointer;
+      filter: grayscale(60%) brightness(0.8);
+      transform: rotate(0deg) scale(1);
+    }
+
+    .gallery img:hover {
+      transform: rotate(5deg) scale(1.2) translateY(-10px);
+      box-shadow: 0 15px 30px rgba(255, 255, 255, 0.2);
+      filter: grayscale(0%) brightness(1);
+    }

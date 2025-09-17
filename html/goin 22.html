@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إرسال بيانات بالبريد</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: rgb(116, 117, 117);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    table {
+      border-collapse: collapse;
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      width: 400px;
+    }
+    th {
+      background: #f694da;
+      color: white;
+      font-size: 18px;
+      padding: 12px;
+      text-align: center;
+    }
+    td {
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+    label {
+      font-weight: bold;
+      color: #333;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      background:  #f694da;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background:  #f5644b;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="mailto:yourmail@example.com" method="POST" enctype="text/plain">
+    <table>
+      <tr>
+        <th colspan="2">📝 نموذج إدخال البيانات</th>
+      </tr>
+      <tr>
+        <td><label for="name">الاسم:</label></td>
+        <td><input type="text" id="name" name="name" required></td>
+      </tr>
+      <tr>
+        <td><label for="email">البريد:</label></td>
+        <td><input type="email" id="email" name="email" required></td>
+      </tr>
+      <tr>
+        <td><label for="message">رسالة:</label></td>
+        <td><textarea id="message" name="message" rows="4"></textarea></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <button type="submit">📨 إرسال</button>
+        </td>
+      </tr>
+    </table>
+ 
